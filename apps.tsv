@@ -1,0 +1,24 @@
+# id|source|package|bundle|group|name|purpose|setup
+shottr|cask|shottr|Shottr.app|core|Shottr|Скриншоты, стрелки, размытие и распознавание текста|Разрешить запись экрана; бесплатная версия периодически предлагает покупку
+rectangle|cask|rectangle|Rectangle.app|core|Rectangle|Раскладывать окна по половинам экрана|Разрешить Универсальный доступ; включить запуск при входе
+raycast|cask|raycast|Raycast.app|core|Raycast|Запуск приложений, поиск, калькулятор и буфер обмена|Выбрать горячую клавишу; для буфера обмена включить историю в настройках
+itsycal|cask|itsycal|Itsycal.app|core|Itsycal|Календарь в строке меню|Включить запуск при входе; доступ к календарям нужен только для событий
+iina|cask|iina|IINA.app|core|IINA|Видеоплеер для разных форматов|При желании выбрать через Открыть с помощью → Изменить всё
+google-chrome|cask|google-chrome|Google Chrome.app|everyday|Google Chrome|Браузер, привычные сайты и расширения|Войти в мамин аккаунт Google, если нужна синхронизация
+telegram|cask|telegram|Telegram.app|everyday|Telegram|Сообщения и звонки|Войти по маминому номеру или QR-коду
+whatsapp|cask|whatsapp|WhatsApp.app|everyday|WhatsApp|Сообщения и звонки|Связать с маминым телефоном по QR-коду
+zoom|cask|zoom|zoom.us.app|everyday|Zoom|Видеозвонки|Разрешить микрофон и камеру при первом звонке
+grandperspective|cask|grandperspective|GrandPerspective.app|extra|GrandPerspective|Посмотреть, какие файлы занимают место|Доступ к папкам выдаётся при сканировании; для защищённых папок может понадобиться Полный доступ к диску
+chatgpt|cask|chatgpt|ChatGPT.app|extra|ChatGPT|Помощник для вопросов и повседневных задач|Войти в мамин аккаунт; подписка оформляется отдельно
+claude|cask|claude|Claude.app|extra|Claude|Помощник для текстов и вопросов|Войти в мамин аккаунт; подписка оформляется отдельно
+obsidian|cask|obsidian|Obsidian.app|extra|Obsidian|Заметки в локальных файлах|Создать мамину папку заметок; синхронизация настраивается отдельно
+notion|cask|notion|Notion.app|extra|Notion|Заметки, списки и документы|Войти в мамин аккаунт
+google-drive|cask|google-drive|Google Drive.app|extra|Google Drive|Синхронизация файлов с Google Drive|Установщик может попросить пароль Mac; затем войти в мамин Google
+handy|cask|handy|Handy.app|extra|Handy|Голосовой ввод текста|Выбрать и скачать модель; разрешить микрофон и Универсальный доступ
+hazeover|cask|hazeover|HazeOver.app|extra|HazeOver|Приглушать фон вокруг активного окна|Пробная версия; для дальнейшего использования нужна лицензия
+ice|cask|jordanbaird-ice|Ice.app|extra|Ice|Скрывать лишние значки в строке меню|Выдать разрешения, которые запросит приложение
+betterdisplay|cask|betterdisplay|BetterDisplay.app|extra|BetterDisplay|Управлять внешним монитором и масштабом|Дополнительные возможности могут требовать Pro-лицензию
+paste|cask|paste|Paste.app|extra|Paste|Менеджер истории буфера обмена|Требует подписку; выбирать, если встроенной истории Raycast мало
+amneziavpn|cask|amneziavpn|AmneziaVPN.app|extra|AmneziaVPN|Клиент для подключения к VPN|Установщик может попросить пароль Mac; добавить мамину конфигурацию VPN отдельно
+dropover|mas|1355679052|Dropover.app|extra|Dropover|Полочка для перетаскивания файлов|Нужен вход в App Store; Pro-покупка оформляется отдельно
+amphetamine|mas|937984704|Amphetamine.app|extra|Amphetamine|Временно не давать Mac засыпать|Нужен вход в App Store; использовать по необходимости

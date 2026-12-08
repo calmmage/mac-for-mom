@@ -1,11 +1,10 @@
 """Exercise the real installer with temporary homes and fake package managers."""
 import os
-from pathlib import Path
 import subprocess
 import tempfile
 import unittest
 import zipfile
-
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASH = "/bin/bash"  # macOS's bundled Bash 3.2, not Homebrew Bash
@@ -20,6 +19,9 @@ class InstallerTests(unittest.TestCase):
         self.bin.mkdir()
         self.calls = self.home / "calls.txt"
         self.env = dict(os.environ, HOME=str(self.home), CALLS=str(self.calls))
+        # Ensure bash startup hooks (e.g. BASH_ENV/ENV) cannot overwrite our isolated HOME.
+        self.env.pop("BASH_ENV", None)
+        self.env.pop("ENV", None)
         self.env["PATH"] = str(self.bin) + os.pathsep + self.env["PATH"]
         self.fake_command("brew", """#!/bin/bash
 printf 'brew %s\\n' "$*" >> "$CALLS"
